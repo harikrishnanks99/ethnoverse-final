@@ -1,0 +1,85 @@
+# Archives
+*.tar
+*.tar.gz
+*.gz
+*.zip
+
+# SSH / PEM keys
+*.pem
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend-app/dist/
+frontend-app/build/
+.npm/
+
+# Logs
+*.log
+logs/
+
+# Docker volumes / data
+auth_db_data/
+chroma_data/
+neo4j_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Caches
+.cache/
+**/fastembed/
+**/.cache/
+
+# Databases
+*.db
+*.sqlite3
+auth_service/data/
+static/images/
+**/static/images/
+
+# OS files
+desktop.ini
+Thumbs.db
+
+# Handwriting Recognition Temporary Files
+**/Handwriting_recognition/temp_images/
+**/Handwriting_recognition/nlp_ready/
+**/Handwriting_recognition/output/
+request_store_backup.json
+
+# Local scripts / dumps
+test_meta.py
+test_query.py
+dump_users*.py
+test_db.py
+test_rules.py
+
+# Build logs
+build_log.txt
+
